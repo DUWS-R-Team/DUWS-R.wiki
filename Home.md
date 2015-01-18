@@ -4,3 +4,7 @@ This project is a fork of Kibot's excellent work on [DUWS](http://forums.bistudi
 ### Useful Tools
 * [SQF Editor](http://www.armaholic.com/page.php?id=14714)
 * [PBO Manager](http://www.armaholic.com/page.php?id=16369)
+
+### Useful Links
+* [Scripting Commands](https://community.bistudio.com/wiki/Category:Scripting_Commands)
+* [Functions](https://community.bistudio.com/wiki/Category:Functions)

@@ -6,5 +6,6 @@ This project is a fork of Kibot's excellent work on [DUWS](http://forums.bistudi
 * [PBO Manager](http://www.armaholic.com/page.php?id=16369)
 
 ### Useful Links
+* [Official Arma 3 Tools](https://community.bistudio.com/wiki/Category:Arma_3_Official_Tools)
 * [Scripting Commands](https://community.bistudio.com/wiki/Category:Scripting_Commands)
 * [Functions](https://community.bistudio.com/wiki/Category:Functions)

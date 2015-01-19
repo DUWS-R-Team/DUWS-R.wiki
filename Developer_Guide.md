@@ -18,3 +18,11 @@ NOTE: All commands here assume you are using "Git Bash" to input them. The gener
   * DUWS-R-Team has standardized on 4 spaces for each indention in code. 
 * Please refrain from placing your name in the source code.
   * The DUWS-R-Team members feel that the code for the project is not "owned" by one member or another. The group as a whole is responsible for all bugs as well as all features. Git supports, via `blame`, seeing the last member that "touched" a line of code as well as all contributors to the project as a whole. 
+
+### Using deployLocalBuild.ps1
+* Create a file named `localDevDeploy.properties`
+* Model the contents of the file as below
+```
+arma3Install=D:\Program Files (x86)\Steam\steamapps\common\Arma 3
+pboManagerInstall=C:\Program Files\PBO Manager v.1.4 beta
+```

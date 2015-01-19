@@ -1,6 +1,10 @@
 ### Useful Links
 * https://help.github.com/articles/fork-a-repo/
 
+### IRC Details
+* Web client can be found on the [Afternet website](http://www.afternet.org/)
+* Channels `#DUWS-R` and `#DUWS-R-Devs`
+
 ### Quick Setup
 NOTE: All commands here assume you are using "Git Bash" to input them. The general process will be the same for using tools other than "Git Bash" but specifics may be different.
 * Fork the project [here](https://github.com/DUWS-R-Team/DUWS-R)

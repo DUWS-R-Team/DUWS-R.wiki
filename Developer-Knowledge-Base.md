@@ -5,4 +5,4 @@ We would also like to mention that this guide, tome, wiki, magical scroll of wha
 
 # Great Starting Points
 * [[Developer_Guide]]
-* [[DKB - Getting Started]]
+* [[Getting Started]]

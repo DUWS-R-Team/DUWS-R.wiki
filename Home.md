@@ -6,6 +6,9 @@ This project is a fork of Kibot's excellent work on [DUWS](http://forums.bistudi
 ### Useful Tools
 * [SQF Editor](http://www.armaholic.com/page.php?id=14714)
 * [PBO Manager](http://www.armaholic.com/page.php?id=16369)
+* 'Diff' tools for merging easily
+  * Free - [KDiff](http://kdiff3.sourceforge.net/)
+  * Inexpensive - [Beyond Compare](http://www.scootersoftware.com/index.php)
 
 ### Useful Links
 * [Official Arma 3 Tools](https://community.bistudio.com/wiki/Category:Arma_3_Official_Tools)

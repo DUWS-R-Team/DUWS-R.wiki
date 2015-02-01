@@ -15,5 +15,6 @@
   * `git checkout MyBranchName` - Put me on my branch
   * `git rebase master` - Update me to my master
     * If you have problem here you most likely need to merge or abort
+      * Some merge tools can be found [here](https://github.com/DUWS-R-Team/DUWS-R/wiki)
       * You can abort by typing `git rebase --abort`
       * You can merge by [following this guide](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/)

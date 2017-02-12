@@ -1,0 +1,1 @@
+* Cannot manually place zones
